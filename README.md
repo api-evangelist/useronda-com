@@ -64,5 +64,144 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ronda is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://useronda.com/
+ronda is an AI code-editing service that lets teams change their existing web app in plain English and ship the result as real GitHub pull requests. It connects to a GitHub repository, runs a copy of the app in a live sandbox of its real dev server so the change can be previewed, and opens a reviewable pull request only when asked, never merging on its own. ronda is driven from ChatGPT, Claude or Cursor and exposes a Model Context Protocol (MCP) server so any MCP-capable agent can open a sandbox, make a change and open a pull request.
+
+**Areas:** Company · AI Coding · Code Generation · GitHub · Pull Requests · Model Context Protocol · Developer Tools · Sandbox
+
+## ronda on APIs.io
+
+Everything profiled for ronda is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/useronda-com/](https://apis.io/providers/useronda-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [ronda MCP server](https://apis.io/apis/useronda-com/ronda-mcp-server/) — Model Context Protocol server (Streamable HTTP) that lets AI agents open sandboxed sessions on a connected GitHub repository, make code changes, preview…
+- [ronda Public API](https://apis.io/apis/useronda-com/useronda-com-public-api/) — Routes safe for unauthenticated / agent discovery.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [ronda Agentic Access](https://apis.io/agentic-access/useronda-com/useronda-com-agentic-access/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [ronda Openapi Overlay](https://apis.io/overlays/useronda-com/useronda-com-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ronda API Rules](https://apis.io/rules/useronda-com/useronda-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ronda Authentication](https://apis.io/security/useronda-com/useronda-com-authentication/)
+- [ronda Domain Security](https://apis.io/security/useronda-com/useronda-com-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [ronda Scopes](https://apis.io/scopes/useronda-com/useronda-com-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [ronda Plans Pricing](https://apis.io/plans/useronda-com/useronda-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [ronda Rate Limits](https://apis.io/rate-limits/useronda-com/useronda-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://useronda.com/)
+- [Documentation](https://useronda.com/mcp)
+- [Pricing](https://useronda.com/pricing)
+- [Sign up](https://app.useronda.com/signup)
+- [Support](https://useronda.com/support)
+- [Blog](https://useronda.com/blog)
+- [Terms of service](https://useronda.com/terms)
+- [Privacy policy](https://useronda.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 49.6** — developing · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 41.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 17.1 |
+| Developer ergonomics | 34.2 |
+| Access clarity | 51.5 |
+
+**Agent readiness 52.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | yes |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 30.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/useronda-com/](https://apis.io/providers/useronda-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ronda: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/useronda-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
